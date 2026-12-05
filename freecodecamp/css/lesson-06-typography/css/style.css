@@ -1,0 +1,23 @@
+/* Typography */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    padding: 10%;
+    font-size: 2rem;
+}
+/* input, button {
+    font: inherit;
+} */
+
+p {
+    text-decoration: none;
+    text-transform: capitalize;
+    text-align: justify;
+    text-indent: 5em;
+    line-height: 1.5;
+    letter-spacing: 0.01em;
+    word-spacing: 0.05em;
+    font-weight: 500;
+    font-style: normal;
+    font-family: "Roboto", sans-serif;
+}

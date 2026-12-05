@@ -1,0 +1,14 @@
+Microsoft visual studio code Extentions:
+Prettier -> will pretty and format code
+VScode-icons -> make showing icons
+Dark-> color change of vs code interface
+Live sever -> right click then open liver server (you can go to your browser)
+github theme -> it will change the theme of vs code
+
+
+
+Websites:
+W3C- its a markup validation service (here we can chcek if our html files contains any errors or not. This site will also show you what errors you did) [https://validator.w3.org/]
+
+
+
