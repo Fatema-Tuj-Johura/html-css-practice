@@ -1,0 +1,156 @@
+@import url("https::/fonts.googleapis.com/css2?family=Nunito&display=swap");
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Nunito", sans-serif;
+}
+
+.grid {
+    display: grid;
+    gap: 1rem;
+    margin-inline: auto;
+    width: min(100% - 2rem, 1100px);
+    grid-auto-rows: minmax(120px, auto);
+}
+
+.container {
+    display: grid;
+    place-content: center;
+}
+
+.box1 {
+    background-color: rgb(139, 139, 243);
+    height: 15rem;
+}
+
+.box2 {
+    background-color: rgb(132, 242, 132);
+}
+
+.box3 {
+    background-color: rgb(227, 229, 151);
+}
+
+.box4 {
+    background-color: rgb(235, 148, 203);
+}
+
+.box5 {
+    background-color: rgb(0, 255, 166); 
+}
+
+.box6 {
+    background-color: rgb(167, 85, 190);  
+}
+
+@media (min-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-areas:
+            "A A"
+            "B C"
+            "D D"
+            "E F";
+    }
+
+    .box1 {
+        background-color: rgb(139, 139, 243);
+        grid-area: A;
+        height: auto;
+    }
+
+    .box2 {
+        background-color: rgb(132, 242, 132);
+        grid-area: B;
+    }
+
+    .box3 {
+        background-color: rgb(227, 229, 151);
+        grid-area: C;
+    }
+
+    .box4 {
+        background-color: rgb(235, 148, 203);
+        grid-area: D;
+    }
+
+    .box5 {
+        background-color: rgb(0, 255, 166);
+        grid-area: E;
+    }
+
+    .box6 {
+        background-color: rgb(167, 85, 190);
+        grid-area: F;
+    }
+}
+
+@media (min-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+        grid-template-areas:
+            "A A B C"
+            "A A D D"
+            "E F F F";
+    }
+
+    .box1 {
+        background-color: rgb(139, 139, 243);
+        grid-area: A;
+        height: auto;
+        background-image: url(../img/magazine_cover1_461.600x256.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .box2 {
+        background-color: rgb(132, 242, 132);
+        grid-area: B;
+        background-image: url(../img/magazine_cover2_222.800x120.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .box3 {
+        background-color: rgb(227, 229, 151);
+        grid-area: C;
+        background-image: url(../img/magazine_cover3_222.800x120.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .box4 {
+        background-color: rgb(235, 148, 203);
+        grid-area: D;
+        background-image: url(../img/magazine_cover4_461.600x120.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .box5 {
+        background-color: rgb(0, 255, 166);
+        grid-area: E;
+        background-image: url(../img/magazine_cover5_222.800x120.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .box6 {
+        background-color: rgb(167, 85, 190);
+        grid-area: F;
+        background-image: url(../img/magazine_cover6_700.400x120.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+    }
+}
